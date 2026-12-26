@@ -34,6 +34,20 @@
 
 ---
 
+## 让 AI 帮你安装（推荐）
+
+把下面这句话贴给你的 AI Agent（Codex / Claude Code / ZCode 等）：
+
+> 帮我安装 https://github.com/zlu761573-eng/luluz-wechat-agent 这个微信 CLI（vchat）：clone 仓库 → `bash install.sh` → 运行 `~/.local/bin/vchat --version` 确认安装。如果我的环境是 macOS 27 + 微信 4.2.x，请先读 `docs/MACOS27_WECHAT42.md` 再操作，不要直接运行 `sudo vchat setup`；否则按 README 运行 `sudo vchat setup`。完成后跑 `vchat doctor` 和 `vchat ls 20` 告诉我结果。
+
+或者手动一行安装：
+
+```bash
+git clone https://github.com/zlu761573-eng/luluz-wechat-agent.git && cd luluz-wechat-agent && bash install.sh && ~/.local/bin/vchat --version
+```
+
+只安装 CLI 本身不需要 sudo、也不需要微信；要解密/查询本地聊天数据时再按下面的版本说明操作。
+
 ## 安装
 
 需要 macOS（Apple Silicon / Intel 均可）、git、Python 3.9+。安装本身无需 sudo。
