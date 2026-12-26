@@ -1,0 +1,30 @@
+# 编译产物（安装时自行 make）
+vchat_native/find_keys_macos
+vchat_native/find_image_key_macos
+__pycache__/
+*.pyc
+.DS_Store
+# 本地数据/密钥绝不入库
+*.db
+keys.json
+
+config.json
+*.db-wal
+*.db-shm
+decrypted/
+snapshots/
+decoded_voices/
+voice_transcriptions.json
+
+# 新增：视频号 / 本机抓取产物（绝不入库）
+.vchat/
+learning/
+capture.jsonl
+capture.state
+*.16k.wav
+*.mp4
+*.mov
+media/
+reviews/
+keys.json
+config.json
